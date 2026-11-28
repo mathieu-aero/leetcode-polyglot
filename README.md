@@ -32,6 +32,7 @@ Click on any ✅ to view the corresponding solution.
 | 0344 | Easy | Reverse String | Pending | [✅](./python/P0344_ReverseString/solution.py) | Pending | Pending 
 | 0367 | Easy | Valid Perfect Square | Pending | [✅](./python/P0367_ValidPerfectSquare/solution.py) | Pending | Pending |
 | 0387 | Easy | First Unique Character In A String | Pending | [✅](./python/P0387_FirstUniqueCharacterInAString/solution.py) | Pending | Pending |
+| 0383 | Easy | Ransom Note | Pending | [✅](./python/P0383_RansomNote/solution.py) | Pending | Pending |
 | 0389 | Easy | Find The Difference | Pending | [✅](./python/P0389_FindTheDifference/solution.py) | Pending | Pending |
 | 0392 | Easy | Is Subsequence | Pending | [✅](./python/P0392_IsSubsequence/solution.py) | Pending | Pending |
 | 0412 | Easy | Fizz Buzz | Pending | [✅](./python/P0412_FizzBuzz/solution.py) | Pending | Pending |
