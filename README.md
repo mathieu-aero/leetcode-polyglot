@@ -27,6 +27,7 @@ Click on any ✅ to view the corresponding solution.
 | 0217 | Easy | Contains Duplicate | Pending | [✅](./python/P0217_ContainsDuplicate/solution.py) | Pending | Pending |
 | 0231 | Easy | Power of Two | Pending | [✅](./python/P0231_PowerOfTwo/solution.py) | Pending | Pending |
 | 0242 | Easy | Valid Anagram | Pending | [✅](./python/P0242_ValidAnagram/solution.py) | Pending | Pending |
+| 0268 | Easy | Missing Number | Pending | [✅](./python/P0268_MissingNumber/solution.py) | Pending | Pending |
 | 0283 | Easy | Move Zeroes | Pending | [✅](./python/P0283_MoveZeroes/solution.py) | Pending | Pending |
 | 0342 | Easy | Power of Four | Pending | [✅](./python/P0342_PowerOfFour/solution.py) | Pending | Pending |
 | 0344 | Easy | Reverse String | Pending | [✅](./python/P0344_ReverseString/solution.py) | Pending | Pending 
