@@ -1,13 +1,13 @@
 # LeetCode Polyglot
 
 <p align="justify">
-Working in the aerospace industry since December 2008, I created this repository to practice algorithms and data structures across **Python**, **Java**, **C#**, and **Rust**, as part of expanding my skills toward application development and artificial intelligence (machine learning and computer vision).
+Working in the aerospace industry since December 2008, I created this repository to practice algorithms and data structures across <b>Python</b>, <b>Java</b>, <b>C#</b>, and <b>Rust</b>, as part of expanding my skills toward application development and artificial intelligence (machine learning and computer vision).
 </p>
 
 ## Approach & Coding Conventions
 
 <p align="justify">
-Coming from a background in **aerospace quality engineering**, I intentionally avoid language-specific one-liners in favor of explicit, predictable, and portable logic:
+Coming from a background in <b>aerospace quality engineering</b>, I intentionally avoid language-specific one-liners in favor of explicit, predictable, and portable logic:
 </p>
 
 * **Explicit Control Flow:** Bounded `while` loops, positive boolean flags, and single exit points (`return`) where practical to keep logic easy to trace and translate across languages.
