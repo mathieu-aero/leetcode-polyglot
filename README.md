@@ -1,6 +1,6 @@
 # LeetCode Polyglot
 
-Solutions to LeetCode problems implemented across **Python**, **Java**, **C#**, and **Rust** as part of an ongoing learning journey in software engineering and algorithms.
+Working in the aerospace industry since December 2008, I created this repository to practice algorithms and data structures across **Python**, **Java**, **C#**, and **Rust**, as part of expanding my skills toward application development and artificial intelligence (machine learning and computer vision).
 
 ## Approach & Coding Conventions
 
