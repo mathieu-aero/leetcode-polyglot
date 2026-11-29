@@ -20,10 +20,10 @@ Click on any topic below to view the detailed list of solved problems and langua
 | **[Strings](./SOLUTIONS.md#strings)** | Character traversal, palindromes, subsequences, string building | 7 | 2 | Pending | Pending |
 | **[Hash Maps, Sets & Stacks](./SOLUTIONS.md#hash-maps-sets--stacks)** | Frequency counters, O(1) lookups, LIFO bracket matching | 7 | 1 | Pending | Pending |
 | **[Binary Search](./SOLUTIONS.md#binary-search)** | Logarithmic O(log n) interval halving, boundary search | 3 | 1 | Pending | Pending |
-| **[Math & Bitwise](./SOLUTIONS.md#math--bitwise)** | Modulo arithmetic, binary carry, XOR properties | 5 | 1 | Pending | Pending |
+| **[Math & Bitwise](./SOLUTIONS.md#math--bitwise)** | Modulo arithmetic, binary carry, XOR properties | 6 | 1 | Pending | Pending |
 | **[Trees & 2D Grids](./SOLUTIONS.md#trees--2d-grids)** | Tree traversals (DFS/BFS), matrix boundary & neighbor checks | 2 | 1 | Pending | Pending |
 | **[Linked Lists, Graphs & DP](./SOLUTIONS.md#linked-lists-graphs--dp)** *(Planned)* | Pointer manipulation, graph traversal, state memoization | 0 | 0 | Pending | Pending |
-| **Total** | **All completed exercises** | **38** | **11** | **0** | **0** |
+| **Total** | **All completed exercises** | **39** | **11** | **0** | **0** |
 
 ## Repository Structure
 
@@ -33,4 +33,5 @@ leetcode-polyglot/
 ├── java/            # Java implementations
 ├── README.md        # Algorithmic roadmap & coding conventions
 └── SOLUTIONS.md     # Complete problem index by category
+
 
