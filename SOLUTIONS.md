@@ -48,6 +48,7 @@ Click on any ✅ to view the code.
 | # | Difficulty | <div align="center">Exercises</div> | Python | Java | C# | Rust |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: |
 | 0001 | Easy | Two Sum | [✅](./python/P0001_TwoSum/solution.py) | [✅](./java/src/P0001_TwoSum/Solution.java) | Pending | Pending |
+| 0013 | Easy | Roman to Integer | [✅](./python/P0013_RomanToInteger/solution.py) | Pending | Pending | Pending |
 | 0020 | Easy | Valid Parentheses | [✅](./python/P0020_ValidParentheses/solution.py) | [✅](./java/src/P0020_ValidParentheses/Solution.java) | Pending | Pending |
 | 0205 | Easy | Isomorphic Strings | [✅](./python/P0205_IsomorphicStrings/solution.py) | Pending | Pending | Pending |
 | 0217 | Easy | Contains Duplicate | [✅](./python/P0217_ContainsDuplicate/solution.py) | Pending | Pending | Pending |
