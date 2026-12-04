@@ -17,6 +17,7 @@ Click on any ✅ to view the code.
 | 0088 | Easy | Merge Sorted Array | [✅](./python/P0088_MergeSortedArray/solution.py) | Pending | Pending | Pending |
 | 0121 | Easy | Best Time To Buy And Sell Stock | [✅](./python/P0121_BestTimeToBuyAndSellStock/solution.py) | Pending | Pending | Pending |
 | 0169 | Easy | Majority Element | [✅](./python/P0169_MajorityElement/solution.py) | Pending | Pending | Pending |
+| 0228 | Easy | Summary Ranges | [✅](./python/P0228_SummaryRanges/solution.py) | Pending | Pending | Pending |
 | 0268 | Easy | Missing Number | [✅](./python/P0268_MissingNumber/solution.py) | Pending | Pending | Pending |
 | 0283 | Easy | Move Zeroes | [✅](./python/P0283_MoveZeroes/solution.py) | Pending | Pending | Pending |
 | 0485 | Easy | Max Consecutives Ones | [✅](./python/P0485_MaxConsecutivesOnes/solution.py) | Pending | Pending | Pending |
@@ -35,7 +36,7 @@ Click on any ✅ to view the code.
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: |
 | 0014 | Easy | Longest Common Prefix | [✅](./python/P0014_LongestCommonPrefix/solution.py) | [✅](./java/src/P0014_LongestCommonPrefix/Solution.java) | Pending | Pending |
 | 0058 | Easy | Length of Last Word | [✅](./python/P0058_LengthOfLastWord/solution.py) | Pending | Pending | Pending |
-| 0067 | Easy | Add Binary | [✅](./python/P0067_AddBinary/solution.py) | Pending | Pending | Pending |
+| 0067 | Medium | Add Binary | [✅](./python/P0067_AddBinary/solution.py) | Pending | Pending | Pending |
 | 0125 | Easy | Valid Palindrome | [✅](./python/P0125_ValidPalindrome/solution.py) | Pending | Pending | Pending |
 | 0344 | Easy | Reverse String | [✅](./python/P0344_ReverseString/solution.py) | Pending | Pending | Pending |
 | 0392 | Easy | Is Subsequence | [✅](./python/P0392_IsSubsequence/solution.py) | Pending | Pending | Pending |
