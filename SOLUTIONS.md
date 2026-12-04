@@ -17,6 +17,7 @@ Click on any ✅ to view the code.
 | 0088 | Easy | Merge Sorted Array | [✅](./python/P0088_MergeSortedArray/solution.py) | Pending | Pending | Pending |
 | 0121 | Easy | Best Time To Buy And Sell Stock | [✅](./python/P0121_BestTimeToBuyAndSellStock/solution.py) | Pending | Pending | Pending |
 | 0169 | Easy | Majority Element | [✅](./python/P0169_MajorityElement/solution.py) | Pending | Pending | Pending |
+| 0228 | Easy | Summary Ranges | [✅](./python/P0228_SummaryRanges/solution.py) | Pending | Pending | Pending |
 | 0268 | Easy | Missing Number | [✅](./python/P0268_MissingNumber/solution.py) | Pending | Pending | Pending |
 | 0283 | Easy | Move Zeroes | [✅](./python/P0283_MoveZeroes/solution.py) | Pending | Pending | Pending |
 | 0485 | Easy | Max Consecutives Ones | [✅](./python/P0485_MaxConsecutivesOnes/solution.py) | Pending | Pending | Pending |
