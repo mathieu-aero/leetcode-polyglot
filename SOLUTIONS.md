@@ -36,7 +36,7 @@ Click on any ✅ to view the code.
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: |
 | 0014 | Easy | Longest Common Prefix | [✅](./python/P0014_LongestCommonPrefix/solution.py) | [✅](./java/src/P0014_LongestCommonPrefix/Solution.java) | Pending | Pending |
 | 0058 | Easy | Length of Last Word | [✅](./python/P0058_LengthOfLastWord/solution.py) | Pending | Pending | Pending |
-| 0067 | Easy | Add Binary | [✅](./python/P0067_AddBinary/solution.py) | Pending | Pending | Pending |
+| 0067 | Medium | Add Binary | [✅](./python/P0067_AddBinary/solution.py) | Pending | Pending | Pending |
 | 0125 | Easy | Valid Palindrome | [✅](./python/P0125_ValidPalindrome/solution.py) | Pending | Pending | Pending |
 | 0344 | Easy | Reverse String | [✅](./python/P0344_ReverseString/solution.py) | Pending | Pending | Pending |
 | 0392 | Easy | Is Subsequence | [✅](./python/P0392_IsSubsequence/solution.py) | Pending | Pending | Pending |
