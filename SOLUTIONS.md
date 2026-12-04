@@ -53,6 +53,7 @@ Click on any ✅ to view the code.
 | 0020 | Easy | Valid Parentheses | [✅](./python/P0020_ValidParentheses/solution.py) | [✅](./java/src/P0020_ValidParentheses/Solution.java) | Pending | Pending |
 | 0205 | Easy | Isomorphic Strings | [✅](./python/P0205_IsomorphicStrings/solution.py) | Pending | Pending | Pending |
 | 0217 | Easy | Contains Duplicate | [✅](./python/P0217_ContainsDuplicate/solution.py) | Pending | Pending | Pending |
+| 0219 | Easy | Contains Duplicate II | [✅](./python/P0219_ContainsDuplicateII/solution.py) | Pending | Pending | Pending |
 | 0242 | Easy | Valid Anagram | [✅](./python/P0242_ValidAnagram/solution.py) | Pending | Pending | Pending |
 | 0383 | Easy | Ransom Note | [✅](./python/P0383_RansomNote/solution.py) | Pending | Pending | Pending |
 | 0387 | Easy | First Unique Character In A String | [✅](./python/P0387_FirstUniqueCharacterInAString/solution.py) | Pending | Pending | Pending |
