@@ -20,6 +20,7 @@ Click on any ✅ to view the code.
 | 0228 | Easy | Summary Ranges | [✅](./python/P0228_SummaryRanges/solution.py) | Pending | Pending | Pending |
 | 0268 | Easy | Missing Number | [✅](./python/P0268_MissingNumber/solution.py) | Pending | Pending | Pending |
 | 0283 | Easy | Move Zeroes | [✅](./python/P0283_MoveZeroes/solution.py) | Pending | Pending | Pending |
+| 0448 | Easy | Find All Numbers Diseappeared In An Array | [✅](./python/P0448_FindDisappearedNumbers/solution.py) | Pending | Pending | Pending |
 | 0455 | Easy | Assign Cookies | [✅](./python/P0455_AssignCookies/solution.py) | Pending | Pending | Pending |
 | 0485 | Easy | Max Consecutives Ones | [✅](./python/P0485_MaxConsecutivesOnes/solution.py) | Pending | Pending | Pending |
 | 0674 | Easy | Longest Continuous Increasing Subsequence | [✅](./python/P0674_LongestContinuousIncreasingSubsequence/solution.py) | Pending | Pending | Pending |
