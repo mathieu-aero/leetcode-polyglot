@@ -25,6 +25,7 @@ Click on any ✅ to view the code.
 | 0485 | Easy | Max Consecutives Ones | [✅](./python/P0485_MaxConsecutivesOnes/solution.py) | Pending | Pending | Pending |
 | 0674 | Easy | Longest Continuous Increasing Subsequence | [✅](./python/P0674_LongestContinuousIncreasingSubsequence/solution.py) | Pending | Pending | Pending |
 | 0724 | Easy | Find Pivot Index | [✅](./python/P0724_FindPivotIndex/solution.py) | Pending | Pending | Pending |
+| 0747 | Easy | Largest Number At Least Twice Of Others | [✅](./python/P0747_LargestNumberAtLeastTwiceOfOthers/solution.py) | Pending | Pending | Pending |
 | 0860 | Easy | Lemonade Change | [✅](./python/P0860_LemonadeChange/solution.py) | Pending | Pending | Pending |
 | 0896 | Easy | Monotonic Array | [✅](./python/P0896_MonotonicArray/solution.py) | Pending | Pending | Pending |
 | 0905 | Easy | Sort Array By Parity | [✅](./python/P0905_SortArrayByParity/solution.py) | Pending | Pending | Pending |
