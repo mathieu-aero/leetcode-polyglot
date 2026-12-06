@@ -35,6 +35,7 @@ Click on any ✅ to view the code.
 | 0905 | Easy | Sort Array By Parity | [✅](./python/P0905_SortArrayByParity/solution.py) | Pending | Pending | Pending |
 | 0977 | Easy | Squares of a Sorted Array | [✅](./python/P0977_SquaresOfASortedArray/solution.py) | Pending | Pending | Pending |
 | 1572 | Easy | Matrix Diagonal Sum | [✅](./python/P1572_MatrixDiagonalSum/solution.py) | Pending | Pending | Pending |
+| 2319 | Easy | Check if Matrix is X Matrix | [✅](./python/P2319_CheckIfMatrixIsXMatrix/solution.py) | Pending | Pending | Pending |
 | 3033 | Easy | Modify The Matrix | [✅](./python/P3033_ModifyTheMatrix/solution.py) | Pending | Pending | Pending |
 
 ---
