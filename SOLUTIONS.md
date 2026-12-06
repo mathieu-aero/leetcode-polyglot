@@ -28,6 +28,7 @@ Click on any ✅ to view the code.
 | 0674 | Easy | Longest Continuous Increasing Subsequence | [✅](./python/P0674_LongestContinuousIncreasingSubsequence/solution.py) | Pending | Pending | Pending |
 | 0724 | Easy | Find Pivot Index | [✅](./python/P0724_FindPivotIndex/solution.py) | Pending | Pending | Pending |
 | 0747 | Easy | Largest Number At Least Twice Of Others | [✅](./python/P0747_LargestNumberAtLeastTwiceOfOthers/solution.py) | Pending | Pending | Pending |
+| 0766 | Easy | Toeplitz Matrix | [✅](./python/P0766_ToeplitzMatrix/solution.py) | Pending | Pending | Pending |
 | 0860 | Easy | Lemonade Change | [✅](./python/P0860_LemonadeChange/solution.py) | Pending | Pending | Pending |
 | 0867 | Easy | Transpose Matrix | [✅](./python/P0867_TransposeMatrix/solution.py) | Pending | Pending | Pending |
 | 0896 | Easy | Monotonic Array | [✅](./python/P0896_MonotonicArray/solution.py) | Pending | Pending | Pending |
