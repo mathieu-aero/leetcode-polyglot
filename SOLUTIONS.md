@@ -33,6 +33,7 @@ Click on any ✅ to view the code.
 | 0896 | Easy | Monotonic Array | [✅](./python/P0896_MonotonicArray/solution.py) | Pending | Pending | Pending |
 | 0905 | Easy | Sort Array By Parity | [✅](./python/P0905_SortArrayByParity/solution.py) | Pending | Pending | Pending |
 | 0977 | Easy | Squares of a Sorted Array | [✅](./python/P0977_SquaresOfASortedArray/solution.py) | Pending | Pending | Pending |
+| 3033 | Easy | Modify The Matrix | [✅](./python/P3033_ModifyTheMatrix/solution.py) | Pending | Pending | Pending |
 
 ---
 
