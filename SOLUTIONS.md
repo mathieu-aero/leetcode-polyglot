@@ -23,6 +23,7 @@ Click on any ✅ to view the code.
 | 0448 | Easy | Find All Numbers Diseappeared In An Array | [✅](./python/P0448_FindDisappearedNumbers/solution.py) | Pending | Pending | Pending |
 | 0455 | Easy | Assign Cookies | [✅](./python/P0455_AssignCookies/solution.py) | Pending | Pending | Pending |
 | 0485 | Easy | Max Consecutives Ones | [✅](./python/P0485_MaxConsecutivesOnes/solution.py) | Pending | Pending | Pending |
+| 0566 | Easy | Reshape The Matrix | [✅](./python/P0566_ReshapeTheMatrix/solution.py) | Pending | Pending | Pending |
 | 0575 | Easy | Distribute Candies | [✅](./python/P0575_DistributeCandies/solution.py) | Pending | Pending | Pending |
 | 0674 | Easy | Longest Continuous Increasing Subsequence | [✅](./python/P0674_LongestContinuousIncreasingSubsequence/solution.py) | Pending | Pending | Pending |
 | 0724 | Easy | Find Pivot Index | [✅](./python/P0724_FindPivotIndex/solution.py) | Pending | Pending | Pending |
