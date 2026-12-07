@@ -22,8 +22,6 @@ Complexity Analysis
   (excluding the output list).
 """
 
-
-
 class Solution(object):
     def findWords(self, words):
         """
@@ -59,3 +57,32 @@ class Solution(object):
             word_nbr += 1
 
         return result
+
+
+if __name__ == "__main__":
+    sol = Solution()
+
+    # 1. Standard cases (LeetCode examples)
+    assert sol.findWords(["Hello", "Alaska", "Dad", "Peace"]) == ["Alaska", "Dad"], "Failed standard mixed case"
+    assert sol.findWords(["omk"]) == [], "Failed no matching word"
+    assert sol.findWords(["adsdf", "sfd"]) == ["adsdf", "sfd"], "Failed all matching words"
+
+    # 2. Edge cases: single-letter words (each row)
+    assert sol.findWords(["q", "a", "z", "M"]) == ["q", "a", "z", "M"], "Failed single-letter words"
+
+    # 3. Edge cases: case sensitivity (ALL CAPS, all lowercase, mixed)
+    assert sol.findWords(["QWERTY", "asdfgh", "ZxCvBnM"]) == ["QWERTY", "asdfgh", "ZxCvBnM"], "Failed case sensitivity"
+
+    # 4. Edge cases: empty input list
+    assert sol.findWords([]) == [], "Failed empty list"
+
+    # 5. Edge cases: duplicate words in input
+    assert sol.findWords(["Dad", "Dad", "Mom"]) == ["Dad", "Dad"], "Failed duplicate words"
+
+    # 6. Edge cases: repeated letters within the same word
+    assert sol.findWords(["aaa", "zzzz", "pppppp"]) == ["aaa", "zzzz", "pppppp"], "Failed repeated characters"
+
+    # 7. Edge cases: only the last letter is on a different row
+    assert sol.findWords(["qwertyuiopa", "asdfghjklz"]) == [], "Failed last-character mismatch"
+
+    print("All test cases passed successfully!")
