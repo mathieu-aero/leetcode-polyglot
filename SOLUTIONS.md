@@ -17,10 +17,11 @@ Click on any ✅ to view the code.
 | 0088 | Easy | Merge Sorted Array | [✅](./python/P0088_MergeSortedArray/solution.py) | Pending | Pending | Pending |
 | 0121 | Easy | Best Time To Buy And Sell Stock | [✅](./python/P0121_BestTimeToBuyAndSellStock/solution.py) | Pending | Pending | Pending |
 | 0169 | Easy | Majority Element | [✅](./python/P0169_MajorityElement/solution.py) | Pending | Pending | Pending |
+| 0171 | Easy | Excel Sheet Column Number | [✅](./python/P0171_ExcelSheetColumnNumber/solution.py) | Pending | Pending | Pending |
 | 0228 | Easy | Summary Ranges | [✅](./python/P0228_SummaryRanges/solution.py) | Pending | Pending | Pending |
 | 0268 | Easy | Missing Number | [✅](./python/P0268_MissingNumber/solution.py) | Pending | Pending | Pending |
 | 0283 | Easy | Move Zeroes | [✅](./python/P0283_MoveZeroes/solution.py) | Pending | Pending | Pending |
-| 0448 | Easy | Find All Numbers Diseappeared In An Array | [✅](./python/P0448_FindDisappearedNumbers/solution.py) | Pending | Pending | Pending |
+| 0448 | Easy | Find All Numbers Disappeared In An Array | [✅](./python/P0448_FindDisappearedNumbers/solution.py) | Pending | Pending | Pending |
 | 0455 | Easy | Assign Cookies | [✅](./python/P0455_AssignCookies/solution.py) | Pending | Pending | Pending |
 | 0485 | Easy | Max Consecutives Ones | [✅](./python/P0485_MaxConsecutivesOnes/solution.py) | Pending | Pending | Pending |
 | 0566 | Easy | Reshape The Matrix | [✅](./python/P0566_ReshapeTheMatrix/solution.py) | Pending | Pending | Pending |
