@@ -68,6 +68,7 @@ Click on any ✅ to view the code.
 | 0383 | Easy | Ransom Note | [✅](./python/P0383_RansomNote/solution.py) | Pending | Pending | Pending |
 | 0387 | Easy | First Unique Character In A String | [✅](./python/P0387_FirstUniqueCharacterInAString/solution.py) | Pending | Pending | Pending |
 | 0389 | Easy | Find The Difference | [✅](./python/P0389_FindTheDifference/solution.py) | Pending | Pending | Pending |
+| 0500 | Easy | Keyboard Row | [✅](./python/P0500_KeyboardRow/solution.py) | Pending | Pending | Pending |
 | 0594 | Easy | Longest Harmonious Subsequence | [✅](./python/P0594_LongestHarmoniousSubsequence/solution.py) | Pending | Pending | Pending |
 
 ---
