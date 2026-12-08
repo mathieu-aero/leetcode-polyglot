@@ -17,7 +17,6 @@ Click on any ✅ to view the code.
 | 0088 | Easy | Merge Sorted Array | [✅](./python/P0088_MergeSortedArray/solution.py) | Pending | Pending | Pending |
 | 0121 | Easy | Best Time To Buy And Sell Stock | [✅](./python/P0121_BestTimeToBuyAndSellStock/solution.py) | Pending | Pending | Pending |
 | 0169 | Easy | Majority Element | [✅](./python/P0169_MajorityElement/solution.py) | Pending | Pending | Pending |
-| 0171 | Easy | Excel Sheet Column Number | [✅](./python/P0171_ExcelSheetColumnNumber/solution.py) | Pending | Pending | Pending |
 | 0228 | Easy | Summary Ranges | [✅](./python/P0228_SummaryRanges/solution.py) | Pending | Pending | Pending |
 | 0268 | Easy | Missing Number | [✅](./python/P0268_MissingNumber/solution.py) | Pending | Pending | Pending |
 | 0283 | Easy | Move Zeroes | [✅](./python/P0283_MoveZeroes/solution.py) | Pending | Pending | Pending |
@@ -62,6 +61,7 @@ Click on any ✅ to view the code.
 | 0001 | Easy | Two Sum | [✅](./python/P0001_TwoSum/solution.py) | [✅](./java/src/P0001_TwoSum/Solution.java) | Pending | Pending |
 | 0013 | Easy | Roman to Integer | [✅](./python/P0013_RomanToInteger/solution.py) | Pending | Pending | Pending |
 | 0020 | Easy | Valid Parentheses | [✅](./python/P0020_ValidParentheses/solution.py) | [✅](./java/src/P0020_ValidParentheses/Solution.java) | Pending | Pending |
+| 0171 | Easy | Excel Sheet Column Number | [✅](./python/P0171_ExcelSheetColumnNumber/solution.py) | Pending | Pending | Pending |
 | 0205 | Easy | Isomorphic Strings | [✅](./python/P0205_IsomorphicStrings/solution.py) | Pending | Pending | Pending |
 | 0217 | Easy | Contains Duplicate | [✅](./python/P0217_ContainsDuplicate/solution.py) | Pending | Pending | Pending |
 | 0219 | Easy | Contains Duplicate II | [✅](./python/P0219_ContainsDuplicateII/solution.py) | Pending | Pending | Pending |
