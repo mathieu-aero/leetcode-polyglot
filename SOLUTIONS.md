@@ -95,6 +95,7 @@ Click on any ✅ to view the code.
 | 0342 | Easy | Power of Four | [✅](./python/P0342_PowerOfFour/solution.py) | Pending | Pending | Pending |
 | 0412 | Easy | Fizz Buzz | [✅](./python/P0412_FizzBuzz/solution.py) | Pending | Pending | Pending |
 | 0441 | Easy | Arranging Coins | [✅](./python/P0441_ArrangingCoins/solution.py) | Pending | Pending | Pending |
+| 0509 | Easy | Fibonacci Number | [✅](./python/P0509_FibonacciNumber/solution.py) | Pending | Pending | Pending |
 
 ---
 
