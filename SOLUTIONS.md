@@ -108,4 +108,6 @@ Click on any ✅ to view the code.
 
 ## Linked Lists, Graphs & DP
 
-*Planned — upcoming exercises on linked lists, graph traversals, and dynamic programming.*
+| # | Difficulty | <div align="center">Exercises</div> | Python | Java | C# | Rust |
+| :---: | :---: | :--- | :---: | :---: | :---: | :---: |
+| 0876 | Easy | Middle of the Linked List | [✅](./python/P0876_MiddleOfTheLinkedList/solution.py) | Pending | Pending | Pending |
