@@ -11,6 +11,7 @@ Click on any ✅ to view the code.
 
 | # | Difficulty | <div align="center">Exercises</div> | Python | Java | C# | Rust |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: |
+| 0011 | Medium | Container With Most Water| [✅](./python/P0011_ContainerWithMostWater/solution.py) | [✅](./java/src/
 | 0026 | Easy | Remove Duplicates From Sorted Array | [✅](./python/P0026_RemoveDuplicatesFromSortedArray/solution.py) | [✅](./java/src/P0026_RemoveDuplicatesFromSortedArray/Solution.java) | Pending | Pending |
 | 0027 | Easy | Remove Element | [✅](./python/P0027_RemoveElement/solution.py) | [✅](./java/src/P0027_RemoveElement/Solution.java) | Pending | Pending |
 | 0066 | Easy | Plus One | [✅](./python/P0066_PlusOne/solution.py) | [✅](./java/src/P0066_PlusOne/Solution.java) | Pending | Pending |
