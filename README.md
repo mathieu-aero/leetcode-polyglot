@@ -20,14 +20,14 @@ Click on any topic below to view the detailed list of solved problems and langua
 
 | Topic | Sub-topics & Patterns | Python | Java | C# | Rust |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **[Arrays & Two Pointers](./SOLUTIONS.md#arrays--two-pointers)** | In-place mutation, converging pointers, prefix sums, greedy passes | 27 | 3 | Pending | Pending |
+| **[Arrays & Two Pointers](./SOLUTIONS.md#arrays--two-pointers)** | In-place mutation, converging pointers, prefix sums, greedy passes | 28 | 3 | Pending | Pending |
 | **[Strings](./SOLUTIONS.md#strings)** | Character traversal, palindromes, subsequences, string building | 7 | 2 | Pending | Pending |
 | **[Hash Maps, Sets & Stacks](./SOLUTIONS.md#hash-maps-sets--stacks)** | Frequency counters, O(1) lookups, LIFO bracket matching | 13 | 2 | Pending | Pending |
 | **[Binary Search](./SOLUTIONS.md#binary-search)** | Logarithmic O(log n) interval halving, boundary search | 3 | 1 | Pending | Pending |
 | **[Math & Bitwise](./SOLUTIONS.md#math--bitwise)** | Modulo arithmetic, binary carry, XOR properties | 8 | 1 | Pending | Pending |
 | **[Trees & 2D Grids](./SOLUTIONS.md#trees--2d-grids)** | Tree traversals (DFS/BFS), matrix boundary & neighbor checks | 2 | 1 | Pending | Pending |
 | **[Linked Lists, Graphs & DP](./SOLUTIONS.md#linked-lists-graphs--dp)** | Pointer manipulation, graph traversal, state memoization | 1 | Pending | Pending | Pending |
-| **Total** | **All completed exercises** | **61** | **10** | **0** | **0** |
+| **Total** | **All completed exercises** | **62** | **10** | **0** | **0** |
 
 ## Repository Structure
 
