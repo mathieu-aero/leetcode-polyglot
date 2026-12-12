@@ -15,6 +15,7 @@ Click on any ✅ to view the code.
 | 0026 | $\color{#00B8A3}\textsf{Easy}$ | Remove Duplicates From Sorted Array | [✅](./python/P0026_RemoveDuplicatesFromSortedArray/solution.py) | [✅](./java/src/P0026_RemoveDuplicatesFromSortedArray/Solution.java) | Pending | Pending |
 | 0027 | $\color{#00B8A3}\textsf{Easy}$ | Remove Element | [✅](./python/P0027_RemoveElement/solution.py) | [✅](./java/src/P0027_RemoveElement/Solution.java) | Pending | Pending |
 | 0066 | $\color{#00B8A3}\textsf{Easy}$ | Plus One | [✅](./python/P0066_PlusOne/solution.py) | [✅](./java/src/P0066_PlusOne/Solution.java) | Pending | Pending |
+| 0079 | $\color{#FFC01E}\textsf{Medium}$ | Word Search | [✅](./python/P0079_WordSearch/solution.py) | Pending | Pending | Pending |
 | 0088 | $\color{#00B8A3}\textsf{Easy}$ | Merge Sorted Array | [✅](./python/P0088_MergeSortedArray/solution.py) | Pending | Pending | Pending |
 | 0121 | $\color{#00B8A3}\textsf{Easy}$ | Best Time To Buy And Sell Stock | [✅](./python/P0121_BestTimeToBuyAndSellStock/solution.py) | Pending | Pending | Pending |
 | 0167 | $\color{#FFC01E}\textsf{Medium}$ | Two Sum II - Input Array Is Sorted | [✅](./python/P0167_TwoSum_II/solution.py) | Pending | Pending | Pending |
