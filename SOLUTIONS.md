@@ -23,6 +23,7 @@ Click on any ✅ to view the code.
 | 0228 | $\color{#00B8A3}\textsf{Easy}$ | Summary Ranges | [✅](./python/P0228_SummaryRanges/solution.py) | Pending | Pending | Pending |
 | 0268 | $\color{#00B8A3}\textsf{Easy}$ | Missing Number | [✅](./python/P0268_MissingNumber/solution.py) | Pending | Pending | Pending |
 | 0283 | $\color{#00B8A3}\textsf{Easy}$ | Move Zeroes | [✅](./python/P0283_MoveZeroes/solution.py) | Pending | Pending | Pending |
+| 0350 | $\color{#00B8A3}\textsf{Easy}$ | Intersection of Two Arrays II | [✅](./python/P0350_IntersectionOfTwoArraysII/solution.py) | Pending | Pending | Pending |
 | 0414 | $\color{#00B8A3}\textsf{Easy}$ | Third Maximum Number | [✅](./python/P0414_ThirdMaximumNumber/solution.py) | Pending | Pending | Pending |
 | 0448 | $\color{#00B8A3}\textsf{Easy}$ | Find All Numbers Disappeared In An Array | [✅](./python/P0448_FindDisappearedNumbers/solution.py) | Pending | Pending | Pending |
 | 0455 | $\color{#00B8A3}\textsf{Easy}$ | Assign Cookies | [✅](./python/P0455_AssignCookies/solution.py) | Pending | Pending | Pending |
