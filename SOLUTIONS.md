@@ -28,6 +28,7 @@ Click on any ✅ to view the code.
 | 0448 | $\color{#00B8A3}\textsf{Easy}$ | Find All Numbers Disappeared In An Array | [✅](./python/P0448_FindDisappearedNumbers/solution.py) | Pending | Pending | Pending |
 | 0455 | $\color{#00B8A3}\textsf{Easy}$ | Assign Cookies | [✅](./python/P0455_AssignCookies/solution.py) | Pending | Pending | Pending |
 | 0485 | $\color{#00B8A3}\textsf{Easy}$ | Max Consecutives Ones | [✅](./python/P0485_MaxConsecutivesOnes/solution.py) | Pending | Pending | Pending |
+| 0506 | $\color{#00B8A3}\textsf{Easy}$ | Relative Ranks | [✅](./python/P0506_RelativeRanks/solution.py) | Pending | Pending | Pending |
 | 0566 | $\color{#00B8A3}\textsf{Easy}$ | Reshape The Matrix | [✅](./python/P0566_ReshapeTheMatrix/solution.py) | Pending | Pending | Pending |
 | 0575 | $\color{#00B8A3}\textsf{Easy}$ | Distribute Candies | [✅](./python/P0575_DistributeCandies/solution.py) | Pending | Pending | Pending |
 | 0645 | $\color{#00B8A3}\textsf{Easy}$ | Set Mismatch | [✅](./python/P0645_SetMismatch/solution.py) | Pending | Pending | Pending |
