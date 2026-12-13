@@ -31,6 +31,7 @@ Click on any ✅ to view the code.
 | 0566 | $\color{#00B8A3}\textsf{Easy}$ | Reshape The Matrix | [✅](./python/P0566_ReshapeTheMatrix/solution.py) | Pending | Pending | Pending |
 | 0575 | $\color{#00B8A3}\textsf{Easy}$ | Distribute Candies | [✅](./python/P0575_DistributeCandies/solution.py) | Pending | Pending | Pending |
 | 0645 | $\color{#00B8A3}\textsf{Easy}$ | Set Mismatch | [✅](./python/P0645_SetMismatch/solution.py) | Pending | Pending | Pending |
+| 0661 | $\color{#00B8A3}\textsf{Easy}$ | Image Smoother| [✅](./python/P0661_ImageSmoother/solution.py) | Pending | Pending | Pending |
 | 0674 | $\color{#00B8A3}\textsf{Easy}$ | Longest Continuous Increasing Subsequence | [✅](./python/P0674_LongestContinuousIncreasingSubsequence/solution.py) | Pending | Pending | Pending |
 | 0724 | $\color{#00B8A3}\textsf{Easy}$ | Find Pivot Index | [✅](./python/P0724_FindPivotIndex/solution.py) | Pending | Pending | Pending |
 | 0747 | $\color{#00B8A3}\textsf{Easy}$ | Largest Number At Least Twice Of Others | [✅](./python/P0747_LargestNumberAtLeastTwiceOfOthers/solution.py) | Pending | Pending | Pending |
